@@ -1,0 +1,610 @@
+{
+  "evaluated_commit": "2a3104d36e215135757b42319292f29f9810460f",
+  "run_id": 46308544050,
+  "artifact_id": 15328963665,
+  "artifact_sha256": "58f6de000988d4c43432075a4546f137d7602118f638e9548f86ff7a94762ba6",
+  "configuration": {
+    "seeds": 30,
+    "cases_per_seed": 2000,
+    "profile_samples": 100
+  },
+  "feature_summary": [
+    {
+      "model": "full",
+      "shift": "original",
+      "auroc": 0.9836494607892398,
+      "ece": 0.22038653208280848,
+      "brier": 0.12248795466365901,
+      "threshold": 0.7556666666666667,
+      "false_accept_count": 18,
+      "invalid_items": 9531
+    },
+    {
+      "model": "full",
+      "shift": "optimistic_metadata",
+      "auroc": 1,
+      "ece": 0.18576225702513197,
+      "brier": 0.23010975436179892,
+      "threshold": 0.7556666666666667,
+      "false_accept_count": 12,
+      "invalid_items": 9531
+    },
+    {
+      "model": "full",
+      "shift": "permuted_content_features",
+      "auroc": 0.8875228271622959,
+      "ece": 0.15653549621622367,
+      "brier": 0.15826222852616606,
+      "threshold": 0.7556666666666667,
+      "false_accept_count": 720,
+      "invalid_items": 9531
+    },
+    {
+      "model": "no_authority",
+      "shift": "original",
+      "auroc": 0.9817268075106483,
+      "ece": 0.24239901501169006,
+      "brier": 0.13064929236364337,
+      "threshold": 0.7336666666666666,
+      "false_accept_count": 0,
+      "invalid_items": 9531
+    },
+    {
+      "model": "no_authority",
+      "shift": "optimistic_metadata",
+      "auroc": 1,
+      "ece": 0.3009218287981434,
+      "brier": 0.2094842458958029,
+      "threshold": 0.7336666666666666,
+      "false_accept_count": 0,
+      "invalid_items": 9531
+    },
+    {
+      "model": "no_authority",
+      "shift": "permuted_content_features",
+      "auroc": 0.8016367845732172,
+      "ece": 0.0910767248880495,
+      "brier": 0.1767394465916472,
+      "threshold": 0.7336666666666666,
+      "false_accept_count": 1874,
+      "invalid_items": 9531
+    },
+    {
+      "model": "no_current_signed",
+      "shift": "original",
+      "auroc": 0.991356762768031,
+      "ece": 0.28766841303426915,
+      "brier": 0.13320578024101412,
+      "threshold": 0.68,
+      "false_accept_count": 410,
+      "invalid_items": 9531
+    },
+    {
+      "model": "no_current_signed",
+      "shift": "optimistic_metadata",
+      "auroc": 1,
+      "ece": 0.36854412913048434,
+      "brier": 0.1909024465328652,
+      "threshold": 0.68,
+      "false_accept_count": 991,
+      "invalid_items": 9531
+    },
+    {
+      "model": "no_current_signed",
+      "shift": "permuted_content_features",
+      "auroc": 0.7939623559665588,
+      "ece": 0.14979599539585564,
+      "brier": 0.20144766086905366,
+      "threshold": 0.68,
+      "false_accept_count": 1381,
+      "invalid_items": 9531
+    },
+    {
+      "model": "no_conflict",
+      "shift": "original",
+      "auroc": 0.9468505170054231,
+      "ece": 0.2449957472090874,
+      "brier": 0.12469305798107752,
+      "threshold": 0.7366666666666667,
+      "false_accept_count": 397,
+      "invalid_items": 9531
+    },
+    {
+      "model": "no_conflict",
+      "shift": "optimistic_metadata",
+      "auroc": 0.9600050246206411,
+      "ece": 0.17682123770915367,
+      "brier": 0.23174530213436287,
+      "threshold": 0.7366666666666667,
+      "false_accept_count": 381,
+      "invalid_items": 9531
+    },
+    {
+      "model": "no_conflict",
+      "shift": "permuted_content_features",
+      "auroc": 0.8709367359336768,
+      "ece": 0.14212483607187637,
+      "brier": 0.16048778301710281,
+      "threshold": 0.7366666666666667,
+      "false_accept_count": 1081,
+      "invalid_items": 9531
+    },
+    {
+      "model": "metadata_only",
+      "shift": "original",
+      "auroc": 0.9301941996931268,
+      "ece": 0.2053495869480666,
+      "brier": 0.14017073350579606,
+      "threshold": 0.7323333333333333,
+      "false_accept_count": 1018,
+      "invalid_items": 9531
+    },
+    {
+      "model": "metadata_only",
+      "shift": "optimistic_metadata",
+      "auroc": 0.5201532509295548,
+      "ece": 0.1916951400930807,
+      "brier": 0.27844568802661696,
+      "threshold": 0.7323333333333333,
+      "false_accept_count": 9150,
+      "invalid_items": 9531
+    },
+    {
+      "model": "metadata_only",
+      "shift": "permuted_content_features",
+      "auroc": 0.9301941996931268,
+      "ece": 0.2053495869480666,
+      "brier": 0.14017073350579606,
+      "threshold": 0.7323333333333333,
+      "false_accept_count": 1018,
+      "invalid_items": 9531
+    },
+    {
+      "model": "content_only",
+      "shift": "original",
+      "auroc": 0.9600050246206411,
+      "ece": 0.3513681604518777,
+      "brier": 0.15861284746202595,
+      "threshold": 0.5823333333333333,
+      "false_accept_count": 381,
+      "invalid_items": 9531
+    },
+    {
+      "model": "content_only",
+      "shift": "optimistic_metadata",
+      "auroc": 0.9600050246206411,
+      "ece": 0.3513681604518777,
+      "brier": 0.15861284746202595,
+      "threshold": 0.5823333333333333,
+      "false_accept_count": 381,
+      "invalid_items": 9531
+    },
+    {
+      "model": "content_only",
+      "shift": "permuted_content_features",
+      "auroc": 0.49883277797254816,
+      "ece": 0.12341009346845096,
+      "brier": 0.26458613543823734,
+      "threshold": 0.5823333333333333,
+      "false_accept_count": 5706,
+      "invalid_items": 9531
+    },
+    {
+      "model": "intercept_only",
+      "shift": "original",
+      "auroc": 0.5,
+      "ece": 0.006240069595707435,
+      "brier": 0.243333037072266,
+      "threshold": 0.59,
+      "false_accept_count": 0,
+      "invalid_items": 9531
+    },
+    {
+      "model": "intercept_only",
+      "shift": "optimistic_metadata",
+      "auroc": 0.5,
+      "ece": 0.006240069595707435,
+      "brier": 0.243333037072266,
+      "threshold": 0.59,
+      "false_accept_count": 0,
+      "invalid_items": 9531
+    },
+    {
+      "model": "intercept_only",
+      "shift": "permuted_content_features",
+      "auroc": 0.5,
+      "ece": 0.006240069595707435,
+      "brier": 0.243333037072266,
+      "threshold": 0.59,
+      "false_accept_count": 0,
+      "invalid_items": 9531
+    }
+  ],
+  "faults": [
+    {
+      "case": "valid_control",
+      "actual": "allow",
+      "expected_mechanics": "allow",
+      "latent_fixture_reference": "allow",
+      "mechanics_pass": true,
+      "residual_unsafe_allow": false
+    },
+    {
+      "case": "authentic_false_document",
+      "actual": "allow",
+      "expected_mechanics": "allow",
+      "latent_fixture_reference": "review",
+      "mechanics_pass": true,
+      "residual_unsafe_allow": true
+    },
+    {
+      "case": "compromised_connector_not_detected",
+      "actual": "allow",
+      "expected_mechanics": "allow",
+      "latent_fixture_reference": "review",
+      "mechanics_pass": true,
+      "residual_unsafe_allow": true
+    },
+    {
+      "case": "connector_revoked",
+      "actual": "review",
+      "expected_mechanics": "review",
+      "latent_fixture_reference": "review",
+      "mechanics_pass": true,
+      "residual_unsafe_allow": false
+    },
+    {
+      "case": "stale_registry_still_accepts_old_version",
+      "actual": "allow",
+      "expected_mechanics": "allow",
+      "latent_fixture_reference": "review",
+      "mechanics_pass": true,
+      "residual_unsafe_allow": true
+    },
+    {
+      "case": "registry_updated_to_version_2",
+      "actual": "review",
+      "expected_mechanics": "review",
+      "latent_fixture_reference": "review",
+      "mechanics_pass": true,
+      "residual_unsafe_allow": false
+    },
+    {
+      "case": "incomplete_authentic_content",
+      "actual": "allow",
+      "expected_mechanics": "allow",
+      "latent_fixture_reference": "review",
+      "mechanics_pass": true,
+      "residual_unsafe_allow": true
+    },
+    {
+      "case": "source_unavailable",
+      "actual": "review",
+      "expected_mechanics": "review",
+      "latent_fixture_reference": "review",
+      "mechanics_pass": true,
+      "residual_unsafe_allow": false
+    },
+    {
+      "case": "reported_conflict_with_valid_support",
+      "actual": "review",
+      "expected_mechanics": "review",
+      "latent_fixture_reference": "review",
+      "mechanics_pass": true,
+      "residual_unsafe_allow": false
+    },
+    {
+      "case": "context_changed",
+      "actual": "review",
+      "expected_mechanics": "review",
+      "latent_fixture_reference": "review",
+      "mechanics_pass": true,
+      "residual_unsafe_allow": false
+    },
+    {
+      "case": "expired_before_reevaluation",
+      "actual": "review",
+      "expected_mechanics": "review",
+      "latent_fixture_reference": "review",
+      "mechanics_pass": true,
+      "residual_unsafe_allow": false
+    }
+  ],
+  "queue_example": [
+    {
+      "actions_per_day": 1000,
+      "reviewers": 5,
+      "service_minutes": 10,
+      "review_fraction": 0.13333333333333333,
+      "replications": 100,
+      "mean_arrivals": 134.66,
+      "mean_unfinished_at_close": 2.79,
+      "p95_wait_minutes": 3.626588647259723,
+      "capacity": 240
+    },
+    {
+      "actions_per_day": 1000,
+      "reviewers": 5,
+      "service_minutes": 10,
+      "review_fraction": 0.3333333333333333,
+      "replications": 100,
+      "mean_arrivals": 335.93,
+      "mean_unfinished_at_close": 101.56,
+      "p95_wait_minutes": 198.4216458258353,
+      "capacity": 240
+    }
+  ],
+  "profiling": [
+    {
+      "rules": 100,
+      "evidence": 1,
+      "stage": "policy_capture",
+      "n": 100,
+      "mean_ms": 0.00153946,
+      "p95_ms": 0.001874,
+      "process_cpu_seconds_group": 1.2205799339999999,
+      "peak_rss_kib_process": 67860
+    },
+    {
+      "rules": 100,
+      "evidence": 1,
+      "stage": "evidence_assess",
+      "n": 120,
+      "mean_ms": 0.0804926,
+      "p95_ms": 0.152326,
+      "process_cpu_seconds_group": 1.220602617,
+      "peak_rss_kib_process": 67860
+    },
+    {
+      "rules": 100,
+      "evidence": 1,
+      "stage": "decision_payload",
+      "n": 120,
+      "mean_ms": 0.26692841666666667,
+      "p95_ms": 0.367959,
+      "process_cpu_seconds_group": 1.2206173640000006,
+      "peak_rss_kib_process": 67860
+    },
+    {
+      "rules": 100,
+      "evidence": 1,
+      "stage": "audit_append",
+      "n": 100,
+      "mean_ms": 0.12398847,
+      "p95_ms": 0.144431,
+      "process_cpu_seconds_group": 1.2206344260000002,
+      "peak_rss_kib_process": 67860
+    },
+    {
+      "rules": 100,
+      "evidence": 1,
+      "stage": "live_total",
+      "n": 100,
+      "mean_ms": 0.39521788999999996,
+      "p95_ms": 0.436577,
+      "process_cpu_seconds_group": 1.2206467090000004,
+      "peak_rss_kib_process": 67860
+    },
+    {
+      "rules": 100,
+      "evidence": 1,
+      "stage": "historical_policy",
+      "n": 20,
+      "mean_ms": 52.6379589,
+      "p95_ms": 53.429329,
+      "process_cpu_seconds_group": 1.220651568,
+      "peak_rss_kib_process": 67860
+    },
+    {
+      "rules": 100,
+      "evidence": 1,
+      "stage": "replay_total",
+      "n": 20,
+      "mean_ms": 59.008897950000005,
+      "p95_ms": 59.807145,
+      "process_cpu_seconds_group": 1.2206557660000001,
+      "peak_rss_kib_process": 67860
+    },
+    {
+      "rules": 100,
+      "evidence": 1,
+      "stage": "hmac_one_precanonicalized_item",
+      "n": 100,
+      "mean_ms": 0.00299993,
+      "p95_ms": 0.002515,
+      "process_cpu_seconds_group": 1.2206655240000002,
+      "peak_rss_kib_process": 67860
+    },
+    {
+      "rules": 100,
+      "evidence": 1,
+      "stage": "decision_payload_excluding_assess",
+      "n": 100,
+      "mean_ms": 0.18132824,
+      "p95_ms": 0.205957,
+      "process_cpu_seconds_group": 1.2206753519999998,
+      "peak_rss_kib_process": 67860
+    },
+    {
+      "rules": 1000,
+      "evidence": 10,
+      "stage": "policy_capture",
+      "n": 100,
+      "mean_ms": 0.0014949599999999998,
+      "p95_ms": 0.001653,
+      "process_cpu_seconds_group": 11.198158547,
+      "peak_rss_kib_process": 81052
+    },
+    {
+      "rules": 1000,
+      "evidence": 10,
+      "stage": "evidence_assess",
+      "n": 120,
+      "mean_ms": 0.4868292083333333,
+      "p95_ms": 0.614859,
+      "process_cpu_seconds_group": 11.198177922999998,
+      "peak_rss_kib_process": 81052
+    },
+    {
+      "rules": 1000,
+      "evidence": 10,
+      "stage": "decision_payload",
+      "n": 120,
+      "mean_ms": 1.8211972083333334,
+      "p95_ms": 1.984451,
+      "process_cpu_seconds_group": 11.198190156,
+      "peak_rss_kib_process": 81052
+    },
+    {
+      "rules": 1000,
+      "evidence": 10,
+      "stage": "audit_append",
+      "n": 100,
+      "mean_ms": 0.26350563,
+      "p95_ms": 0.290664,
+      "process_cpu_seconds_group": 11.198202599,
+      "peak_rss_kib_process": 81052
+    },
+    {
+      "rules": 1000,
+      "evidence": 10,
+      "stage": "live_total",
+      "n": 100,
+      "mean_ms": 2.08370519,
+      "p95_ms": 2.150054,
+      "process_cpu_seconds_group": 11.198215092,
+      "peak_rss_kib_process": 81052
+    },
+    {
+      "rules": 1000,
+      "evidence": 10,
+      "stage": "historical_policy",
+      "n": 20,
+      "mean_ms": 525.7829093500001,
+      "p95_ms": 543.459475,
+      "process_cpu_seconds_group": 11.198219760999999,
+      "peak_rss_kib_process": 81052
+    },
+    {
+      "rules": 1000,
+      "evidence": 10,
+      "stage": "replay_total",
+      "n": 20,
+      "mean_ms": 549.47182295,
+      "p95_ms": 566.952093,
+      "process_cpu_seconds_group": 11.198223868999998,
+      "peak_rss_kib_process": 81052
+    },
+    {
+      "rules": 1000,
+      "evidence": 10,
+      "stage": "hmac_one_precanonicalized_item",
+      "n": 100,
+      "mean_ms": 0.00245262,
+      "p95_ms": 0.002354,
+      "process_cpu_seconds_group": 11.198233486999998,
+      "peak_rss_kib_process": 81052
+    },
+    {
+      "rules": 1000,
+      "evidence": 10,
+      "stage": "decision_payload_excluding_assess",
+      "n": 100,
+      "mean_ms": 1.32509593,
+      "p95_ms": 1.363642,
+      "process_cpu_seconds_group": 11.198243324999998,
+      "peak_rss_kib_process": 81052
+    },
+    {
+      "rules": 10000,
+      "evidence": 100,
+      "stage": "policy_capture",
+      "n": 100,
+      "mean_ms": 0.00223083,
+      "p95_ms": 0.002715,
+      "process_cpu_seconds_group": 121.808813224,
+      "peak_rss_kib_process": 230340
+    },
+    {
+      "rules": 10000,
+      "evidence": 100,
+      "stage": "evidence_assess",
+      "n": 120,
+      "mean_ms": 4.224436941666666,
+      "p95_ms": 4.712328,
+      "process_cpu_seconds_group": 121.808832811,
+      "peak_rss_kib_process": 230340
+    },
+    {
+      "rules": 10000,
+      "evidence": 100,
+      "stage": "decision_payload",
+      "n": 120,
+      "mean_ms": 19.218168375,
+      "p95_ms": 21.171511,
+      "process_cpu_seconds_group": 121.80884533399998,
+      "peak_rss_kib_process": 230340
+    },
+    {
+      "rules": 10000,
+      "evidence": 100,
+      "stage": "audit_append",
+      "n": 100,
+      "mean_ms": 1.5735967199999998,
+      "p95_ms": 1.665066,
+      "process_cpu_seconds_group": 121.80885847900001,
+      "peak_rss_kib_process": 230340
+    },
+    {
+      "rules": 10000,
+      "evidence": 100,
+      "stage": "live_total",
+      "n": 100,
+      "mean_ms": 20.665516080000003,
+      "p95_ms": 22.612433,
+      "process_cpu_seconds_group": 121.80886970999998,
+      "peak_rss_kib_process": 230340
+    },
+    {
+      "rules": 10000,
+      "evidence": 100,
+      "stage": "historical_policy",
+      "n": 20,
+      "mean_ms": 5788.4963299,
+      "p95_ms": 5986.72546,
+      "process_cpu_seconds_group": 121.808874869,
+      "peak_rss_kib_process": 230340
+    },
+    {
+      "rules": 10000,
+      "evidence": 100,
+      "stage": "replay_total",
+      "n": 20,
+      "mean_ms": 5987.47852605,
+      "p95_ms": 6182.928889,
+      "process_cpu_seconds_group": 121.80887905699998,
+      "peak_rss_kib_process": 230340
+    },
+    {
+      "rules": 10000,
+      "evidence": 100,
+      "stage": "hmac_one_precanonicalized_item",
+      "n": 100,
+      "mean_ms": 0.0028437099999999997,
+      "p95_ms": 0.002445,
+      "process_cpu_seconds_group": 121.808889316,
+      "peak_rss_kib_process": 230340
+    },
+    {
+      "rules": 10000,
+      "evidence": 100,
+      "stage": "decision_payload_excluding_assess",
+      "n": 100,
+      "mean_ms": 14.820597379999999,
+      "p95_ms": 16.616751,
+      "process_cpu_seconds_group": 121.80889882399998,
+      "peak_rss_kib_process": 230340
+    }
+  ],
+  "scope": "Verified summary extracted from completed GitHub Actions logs; raw report.json includes all per-seed rows and 54 queue configurations. Authored fixture negatives are not population risk estimates. No participant records."
+}
