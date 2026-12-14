@@ -4,6 +4,7 @@
 
 **Deterministic authorization with typed evidence admission, human-review routing, historical replay and authenticated audit records.**
 
+[![DOI](https://zenodo.org/badge/github/1318720591.svg)](https://doi.org/10.5281/zenodo.25188841)
 [![CI](https://github.com/vtavakkoli/veriweave-govern/actions/workflows/ci.yml/badge.svg)](https://github.com/vtavakkoli/veriweave-govern/actions/workflows/ci.yml)
 [![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](https://www.python.org/)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-green.svg)](LICENSE)
@@ -367,6 +368,8 @@ with the University of Klagenfurt. His work includes enterprise architecture
 and AI governance.
 
 ## Citation and license
+
+The archived publication artifact is available at [Zenodo DOI 10.5281/zenodo.25188842](https://doi.org/10.5281/zenodo.25188842).
 
 Citation metadata is provided in [`CITATION.cff`](CITATION.cff). Licensed under
 the **Apache License 2.0**; see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE).
