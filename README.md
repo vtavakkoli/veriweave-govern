@@ -352,7 +352,7 @@ and independent security review. See [`SECURITY.md`](SECURITY.md) and
 
 ## Project status
 
-**v0.4.0 is the publication-validation edition.** It is suitable for research,
+**v0.5.0 is the publication-validation edition.** It is suitable for research,
 demonstrations, controlled pilots, benchmark development, consulting
 assessments and integration work. The IEEE Access paper snapshot records a
 completed two-annotator validation of the 150 constructed regulation-grounded
